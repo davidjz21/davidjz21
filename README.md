@@ -1,7 +1,6 @@
 <h1>👋 Hi, I'm David</h1>
 
 <div>
-<a href="https://linkedin.com/in/david-peláez-480ba0284"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:w.yield807@simplelogin.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </div>
 
